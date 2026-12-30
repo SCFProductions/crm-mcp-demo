@@ -1,0 +1,15 @@
+# Installed packages and caches
+.venv/
+__pycache__/
+.pytest_cache/
+
+# The activity log stays on your own computer
+activity.log
+
+# Secrets: never put keys in GitHub (needed from step 3)
+.env
+credentials/
+*service-account*.json
+
+# macOS
+.DS_Store
