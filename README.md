@@ -1,5 +1,7 @@
 # CRM demo: a small, safe MCP server for Claude
 
+**[Watch the video demo](https://youtu.be/nnQas65JrlM)**
+
 Lets Claude search a contact list and add new contacts, and nothing else.
 Built with Python and the official MCP SDK. All contacts are invented.
 
